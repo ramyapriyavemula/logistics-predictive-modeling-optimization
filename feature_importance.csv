@@ -1,0 +1,11 @@
+feature,importance
+distance_km,0.43853259149098023
+num_stops_on_route,0.14046165392562726
+traffic_index,0.09839889895652573
+package_weight_kg,0.06401939929654721
+depot_congestion,0.06276167744408007
+weather_severity,0.061980506679034375
+driver_experience_years,0.04523691141415548
+vehicle_type_van,0.041527154775906835
+is_peak_season,0.03988505804076889
+vehicle_type_truck,0.007196147976373939

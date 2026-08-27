@@ -1,0 +1,5 @@
+Model,Test RMSE,Test MAE,Test R2,CV RMSE (mean),CV RMSE (std)
+Linear Regression,0.645,0.51,0.75,0.62,0.013
+Decision Tree,0.859,0.676,0.556,0.873,0.028
+Random Forest,0.697,0.544,0.708,0.686,0.019
+Random Forest (Tuned),0.695,0.542,0.709,0.695,
